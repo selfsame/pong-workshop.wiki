@@ -1,9 +1,8 @@
 ```clj
 
-(check divide [a b] {b neg?} false)
+(check divide [a b] {b neg?} (prn "imagination error") nil)
 (rule divide [a b] {a number? b number?} (/ a b))
-(rule divide [a b] {a vector? b vector?} (mapv / a b))
-
+(rule divide [a b] {a vector? b vector?} (mapv divide a b))
 
 (after init [it] {it (has :children)}
   (mapv init @(:children it)))
