@@ -28,9 +28,15 @@ Then I spent a few days thinking about how else I could of wrote pong.
 * novel features need to be integrated externally, back to square one
 * still a good thing, but it's not what we're looking for
 
+With libs and an engine we can have better tools to make pong-likes.  Now we can explore, finding things like vertical pong, gravity pong, pong with 100 balls, pong with the paddles in the middle.
+
+Are there concepts to explore outside this domain?  On monday the [#A11y game jam](http://jams.gamejolt.io/a11yjam2015) is starting, where you take a game and make it more accessible for players with disability.  Suddenly we are thinking about pong for the visually impaired.  Can we use stereo sound, volume, and doppler pitch to render the pong state?  Can we generate descriptive paragraphs for screen readers while maintaining the fast paced pong action?
+
+Our libs and engine are now of little use.
+
 # Back to thinking (and reading)
 
-* we want a system with tiny vocab 
+* we want tiny vocab instead of large API
 * (phonemes instead of words)
 * we want a system that doesn't "do" anything, but provides a better lang for doing
 * moving closer to a DSL (domain specific lang)
@@ -40,7 +46,8 @@ Then I spent a few days thinking about how else I could of wrote pong.
 
 * not for evaluation, it's all in your head (think trying on outfits).
 * is it clear? is it verbose and expressive?
-* iterate the code as you realize implementation
+* clojure macros open a world of creative forms
+* iterate the code as you realize implementation specifics
 
 ## 2 imaginary systems
 
