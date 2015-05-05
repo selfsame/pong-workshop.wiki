@@ -48,7 +48,9 @@ Our libs and engine are now of little use.
 
 * not for evaluation, it's all in your head (think trying on outfits).
 * is it clear? is it verbose and expressive?
+* is it fun? 
 * clojure macros open a world of creative forms
+  * be clear when leaving valid syntax forms (code walking macros add complexity)
 * iterate the code as you realize implementation specifics
 
 ## 2 imaginary systems
