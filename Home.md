@@ -14,7 +14,7 @@ This workshop isn't about writing pong, but about **designing systems** to write
 
 ## critiquing our current systems
 
-[I wrote pong.](pong)
+[I wrote pong.](pong-implementation)
 
 Then I spent a few days thinking about how else I could of wrote pong.
 
