@@ -53,7 +53,7 @@ Our libs and engine are now of little use.
 
 [component entity system](compentity) - inspired by Unity
 
-[predicate dispatch system](rules) - inspired by Inform7
+[predicate dispatch system](predicate-dispatch) - inspired by Inform7
 
 # now we vote on which one to implement!
 
