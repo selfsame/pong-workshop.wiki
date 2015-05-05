@@ -1,3 +1,5 @@
+outline for [clojurescript NYC workshop](http://www.meetup.com/ClojureScript-NYC/events/222110120/)
+
 #on pong
 
 Is pong interesting? 
